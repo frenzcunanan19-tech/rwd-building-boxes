@@ -1,0 +1,206 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.logo{
+    min-height: 130px;
+    width: 260px;
+    background-color: #B97A57;
+    display: inline-block;
+    margin-right: 20px auto;
+}
+.wrapper{
+    padding: 20px;
+    width: 940px;
+    background-color: #FFD9B7;
+    margin: 0px auto;
+}
+.navigation{
+
+    min-height: 130px;
+    width: 655px;
+    background-color: #FF7F27;
+    display: inline-block;
+}
+.main_content{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    min-height: 250px;
+    width: 880px;
+    background-color: #880015;
+    display: inline-block;
+    padding: 20px;
+    
+}
+.about{
+    min-height: 250px;
+    width: 650px;
+    background-color: #FFAEC9;
+    display: inline-block;
+    margin-right: 55px;
+    
+}
+.advertisement{
+    min-height: 200px;
+    width: 155px;
+    background-color: #C8BFE7;
+    display: inline-block;
+    vertical-align: top;
+}
+.sponsors{
+    min-height: 65px;
+    width: 310px;
+    background-color: #FFFF88;
+    display: inline-block;
+}
+@media only screen and (max-width: 480px){
+    .logo{
+    height: 70px;
+    width:480px;
+    background-color: #B97A57;
+    display: inline-block;
+}
+.wrapper{
+    padding: 20px;
+    width: 940px;
+    background-color: #FFD9B7;
+    margin: 0px auto;
+}
+.navigation{
+min-height: 70px;
+    width: 950px;
+    background-color: #FF7F27;
+    display: inline-block;
+
+}
+.main_content{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    min-height: 250px;
+    width: 880px;
+    background-color: #880015;
+    display: inline-block;
+    padding: 20px;
+    
+}
+.about{
+    min-height: 250px;
+    width: 650px;
+    background-color: #FFAEC9;
+    display: inline-block;
+    margin-right: 55px;
+    
+}
+.advertisement{
+   display: none;
+}
+.sponsors{
+    min-height: 65px;
+    width: 480px;
+    background-color: #FFFF88;
+    display: inline-block;
+}
+}
+
+
+@media only screen and (min-width: 481px){
+    .logo{
+    min-height: 70px;
+    width: 250px;
+    gap: 20px;
+    background-color: #B97A57;
+    display: inline-block;
+}
+.wrapper{
+    padding: 2px;
+    width: 940px;
+    background-color: #FFD9B7;
+    margin: 20px auto;
+}
+.navigation{
+   min-height: 70px;
+    width: 670px;
+    background-color: #FF7F27;
+    display: inline-block;
+}
+.main_content{
+    margin-top: 10x;
+    margin-bottom: 10px;
+    min-height: 270px;
+    width: 900px;
+    background-color: #880015;
+    display: inline-block;
+    padding: 20px;
+    
+}
+.about{
+    min-height: 300px;
+    width: 900px;
+    background-color: #FFAEC9;
+    display: inline-block;
+    margin-right: 55px;  
+}
+.advertisement{
+    display: none;
+}
+
+.sponsors{
+    min-height: 65px;
+    width: 450px;
+    background-color: #FFFF88;
+    display: inline-block;
+}
+}
+@media only screen and (min-width: 1024px){
+    .logo{
+    min-height: 130px;
+    width: 260px;
+    background-color: #B97A57;
+    display: inline-block;
+    margin-right: 20px auto;
+}
+.wrapper{
+    padding: 20px;
+    width: 940px;
+    background-color: #FFD9B7;
+    margin: 0px auto;
+}
+.navigation{
+
+    min-height: 130px;
+    width: 655px;
+    background-color: #FF7F27;
+    display: inline-block;
+}
+.main_content{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    min-height: 250px;
+    width: 880px;
+    background-color: #880015;
+    display: inline-block;
+    padding: 20px;
+}
+.about{
+    min-height: 250px;
+    width: 650px;
+    background-color: #FFAEC9;
+    display: inline-block;
+    margin-right: 55px;
+}
+.advertisement{
+    min-height: 200px;
+    width: 155px;
+    background-color: #C8BFE7;
+    display: inline-block;
+    vertical-align: top;
+}
+.sponsors{
+    min-height: 65px;
+    width: 310px;
+    background-color: #FFFF88;
+    display: inline-block;
+}
+}
+
+    
